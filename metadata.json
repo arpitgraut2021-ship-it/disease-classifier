@@ -1,0 +1,8 @@
+
+{
+  "name": "Disease Classifier - Advanced Skin Analysis",
+  "description": "A high-performance skin disease classification platform leveraging an ensemble-inspired architecture for accurate dermatological analysis and history tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
